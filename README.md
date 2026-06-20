@@ -21,10 +21,10 @@ Microsoft Excel
 GitHub
 Dashboard Preview
 
-[Dashboard Screenshot](Dashboard_Screenshot_Cognos.png)
-
 
 Key Insights
 Procurement spending increased significantly in recent years.
 A small number of organisations account for a large share of procurement value.
 Regional spending patterns vary considerably across the UK.
+
+![Dashboard Screenshot](Dashboard_Screenshot_Cognos.png)
