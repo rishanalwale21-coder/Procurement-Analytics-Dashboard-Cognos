@@ -21,7 +21,7 @@ Microsoft Excel
 GitHub
 Dashboard Preview
 
-
+[Dashboard Screenshot](Dashboard_Screenshot_Cognos.png)
 
 
 Key Insights
